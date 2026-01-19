@@ -1,17 +1,18 @@
 package db
 
 import (
-	"go.mongodb.org/mongo-driver/mongo"
 	"sync"
+
+	"go.mongodb.org/mongo-driver/mongo"
 
 	"github.com/go-redis/redis"
 	_ "github.com/go-sql-driver/mysql"
-	"github.com/go-xorm/xorm"
+	"gorm.io/gorm"
 )
 
 var (
 	err     error
-	mysqlDb *xorm.Engine
+	mysqlDb *gorm.DB
 	redisDb *redis.Client
 	mgo     *mongo.Client
 	m       sync.Mutex
@@ -25,7 +26,7 @@ func Init() {
 	initMongoDb()
 }
 
-func GetMySqlDb() *xorm.Engine {
+func GetMySqlDb() *gorm.DB {
 	return mysqlDb
 }
 

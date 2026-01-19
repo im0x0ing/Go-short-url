@@ -3,8 +3,9 @@ package config
 import (
 	"path/filepath"
 	"sync"
+
+	"gopkg.in/ini.v1"
 )
-import "github.com/go-ini/ini"
 
 var (
 	mysqlConfig defaultMysqlConfig

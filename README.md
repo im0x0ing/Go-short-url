@@ -1,5 +1,37 @@
 # short_url
 Short link 短链接服务器
+
+## 🚀 快速开始
+
+### 📖 完整运行指南（推荐阅读）
+
+
+### 快速命令
+
+```bash
+# 1. 启动 MySQL 和 Redis 服务
+docker-compose up -d
+
+# 2. 验证服务状态
+docker-compose ps
+
+# 3. 启动应用
+go run main.go
+
+# 4. 测试 API
+curl -X POST http://127.0.0.1:8099/v1/create_url \
+  -F "url=https://www.google.com" \
+  -F "status=1"
+```
+
+### 详细文档
+
+- **完整运行指南**：[RUN_GUIDE.md](RUN_GUIDE.md) - 包含完整的启动和测试步骤
+- **Docker 使用说明**：[docker/README.md](docker/README.md) - Docker 服务详细配置
+- **数据库配置指南**：[doc/DATABASE_SETUP_GUIDE.md](doc/DATABASE_SETUP_GUIDE.md) - 不使用 Docker 的传统安装方式
+
+---
+
 ### 什么是短链接   
 就是把普通网址，转换成比较短的网址。比如：https://dwz.cn/XzhYJMkZ
 

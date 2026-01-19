@@ -7,7 +7,7 @@ import (
 
 	"github.com/go-redis/redis"
 
-	"github.com/go-xorm/xorm"
+	"gorm.io/gorm"
 )
 
 var (
@@ -16,7 +16,7 @@ var (
 )
 
 type service struct {
-	m *xorm.Engine
+	m *gorm.DB
 	r *redis.Client
 }
 
